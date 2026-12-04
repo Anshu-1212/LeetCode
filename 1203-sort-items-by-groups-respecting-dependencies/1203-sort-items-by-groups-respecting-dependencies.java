@@ -6,8 +6,8 @@ class Solution {
             if(!map.containsKey(group[i])) map.put(group[i],new ArrayList<>());
             map.get(group[i]).add(i);
         }
-        int[]grpf=new int[m];                       //group indegree
-        int[]itpf=new int[n];                       //item indegree
+        int[]grin=new int[m];                       //group indegree
+        int[]itin=new int[n];                       //item indegree
         List<Integer>[]gradj=new ArrayList[m];      //group adjacency     
         List<Integer>[]itadj=new ArrayList[n];      //item adjacency
         for(int i=0;i<m;i++){
@@ -21,11 +21,11 @@ class Solution {
             for(int a:l){
                 if(group[i]!=group[a]){
                     gradj[group[a]].add(group[i]);
-                    grpf[group[i]]++;
+                    grin[group[i]]++;
                 }
                 else{
                     itadj[a].add(i);
-                    itpf[i]++;
+                    itin[i]++;
                 }
             }
         }
@@ -34,24 +34,24 @@ class Solution {
         int[]ans=new int[n];
         int x=0;
         for(int i=0;i<m;i++){
-            if(grpf[i]==0) qgr.add(i);
+            if(grin[i]==0) qgr.add(i);
         }
         while(!qgr.isEmpty()){
             int t=qgr.poll();
             for(int a:gradj[t]){
-                grpf[a]--;
-                if(grpf[a]==0) qgr.add(a);
+                grin[a]--;
+                if(grin[a]==0) qgr.add(a);
             }
             if(map.get(t)==null)  continue;
             for(int b:map.get(t)){
-                if(itpf[b]==0) qit.add(b);
+                if(itin[b]==0) qit.add(b);
             }
             while(!qit.isEmpty()){
                 int tt=qit.poll();
                 ans[x++]=tt;
                 for(int aa:itadj[tt]){
-                    itpf[aa]--;
-                    if(itpf[aa]==0) qit.add(aa);
+                    itin[aa]--;
+                    if(itin[aa]==0) qit.add(aa);
                 }
             }
         }
