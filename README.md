@@ -280,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0834-sum-of-distances-in-tree](https://github.com/Anshu-1212/LeetCode/tree/master/0834-sum-of-distances-in-tree) |
 | [0997-find-the-town-judge](https://github.com/Anshu-1212/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Anshu-1212/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Anshu-1212/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1615-maximal-network-rank](https://github.com/Anshu-1212/LeetCode/tree/master/1615-maximal-network-rank) |
 | [1791-find-center-of-star-graph](https://github.com/Anshu-1212/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Anshu-1212/LeetCode/tree/master/2076-process-restricted-friend-requests) |
@@ -540,6 +541,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Anshu-1212/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Anshu-1212/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Eulerian Circuit
 |  |
 | ------- |
