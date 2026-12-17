@@ -22,8 +22,6 @@ class Solution {
             int l=i-1>=0?pref[i-1]:0;
             int r=i+1<n?suff[i+1]:0;
             mx=Math.max(mx,Math.max(l+1,r+1));
-            // int dl,dr,dc;
-            // boolean fl=false,fr=false,fc=false;
             if(i-2>=0 && i+1<n && 2*(nums[i-1]-nums[i-2])==nums[i+1]-nums[i-1]){
                 mx=Math.max(mx,l+2);
             }
