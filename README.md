@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Anshu-1212/LeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Anshu-1212/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Anshu-1212/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0072-edit-distance](https://github.com/Anshu-1212/LeetCode/tree/master/0072-edit-distance) |
 | [0301-remove-invalid-parentheses](https://github.com/Anshu-1212/LeetCode/tree/master/0301-remove-invalid-parentheses) |
 | [0399-evaluate-division](https://github.com/Anshu-1212/LeetCode/tree/master/0399-evaluate-division) |
 | [0474-ones-and-zeroes](https://github.com/Anshu-1212/LeetCode/tree/master/0474-ones-and-zeroes) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Anshu-1212/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Anshu-1212/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0072-edit-distance](https://github.com/Anshu-1212/LeetCode/tree/master/0072-edit-distance) |
 | [0120-triangle](https://github.com/Anshu-1212/LeetCode/tree/master/0120-triangle) |
 | [0174-dungeon-game](https://github.com/Anshu-1212/LeetCode/tree/master/0174-dungeon-game) |
 | [0300-longest-increasing-subsequence](https://github.com/Anshu-1212/LeetCode/tree/master/0300-longest-increasing-subsequence) |
