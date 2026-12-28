@@ -19,12 +19,8 @@ class Solution {
                 i++;
                 continue;
             }
-            // if(!ill[i] && (i+1<n || ill[i+1])){
             if(i+1>=n || ill[i+1]){
                 ans++;
-                // ill[i]=true;
-                // if(i+1<n) ill[i+1]=true;
-                // if(i-1>=0) ill[i-1]=true;
                 i+=2;
                 continue;
             }
